@@ -1,0 +1,8 @@
+services:
+  wallos:
+    image: bellamy/wallos:5.13.0
+    restart: unless-stopped
+    ports:
+      - "8282:80"
+    volumes:
+      - ./app-data:/var/www/html/db
